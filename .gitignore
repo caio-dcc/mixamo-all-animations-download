@@ -1,0 +1,24 @@
+# Credenciais e tokens locais (NUNCA commitar)
+.mixamo_token
+.env
+.env.*
+!.env.example
+
+# Saídas e arquivos gerados localmente
+*.fbx
+*.log
+mixamo_audit_report.json
+mixamo_manifest.json
+downloads/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
